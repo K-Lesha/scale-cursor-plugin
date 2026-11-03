@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "scale": {"type": "http", "url": "https://scale.splitbuild.net/api/external/v1/mcp"}
+  }
+}

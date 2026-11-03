@@ -1,0 +1,6 @@
+{
+  "name": "scale-splitbuild",
+  "owner": {"name": "ApplePie creative agency OG", "email": "alex@applepie.digital"},
+  "metadata": {"description": "SCALE by split/build plugin for Cursor and Grok Bot", "version": "1.0.0"},
+  "plugins": [{"name": "scale", "source": "./plugins/scale", "description": "Connect your SCALE project-management workspace via MCP (OAuth 2.1)."}]
+}

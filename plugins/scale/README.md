@@ -1,6 +1,6 @@
 # SCALE plugin for Cursor / Grok Bot
 
-SCALE by split/build is a project-management platform for agencies and product teams. The SCALE connector lets your assistant work with your workspace directly: find projects and tasks, create and update tasks, leave comments, log time, check team workload and review meetings and calls, all with your existing SCALE permissions. Sign-in uses OAuth 2.1.
+SCALE by split/build is one system for projects, communication and money, for any team that works in projects. The SCALE connector lets your assistant work with your workspace directly: find projects and tasks, create and update tasks, leave comments, log time, check team workload and review meetings and calls, all with your existing SCALE permissions. Sign-in uses OAuth 2.1.
 
 ## Setup
 1. Install the **SCALE** plugin from the marketplace (or add this repo as a plugin source).
